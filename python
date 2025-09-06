@@ -1,0 +1,24 @@
+print("Hello World\nHello World")
+print("print ('what to print:') ")
+print("Rajdeep")
+print("hello"+" "+"rajdeep")
+name=(input('Enter your name'))
+length=len(name)
+print(length)
+a= input("Enter the value of a=")
+b=input("Enter the value of b=")
+temp=a 
+a=b
+b=temp
+print("a="+a)
+print("b="+b)
+var_1=120
+var_2=20.9
+print(type(var_1))
+print(type(var_2))
+name="rajdeep garai"
+print(name[5])
+print(len(name))
+val=True
+print(type(val))
+print 
